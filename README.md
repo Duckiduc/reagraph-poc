@@ -12,17 +12,20 @@ This is a React.js project built with Vite and integrated with Reagraph for inte
 ## Getting Started
 
 ### Prerequisites
+
 - Node.js (version 14 or higher)
 - npm or yarn
 
 ### Installation
 
 1. Install dependencies:
+
    ```bash
    npm install
    ```
 
 2. Start the development server:
+
    ```bash
    npm run dev
    ```
@@ -37,24 +40,17 @@ This is a React.js project built with Vite and integrated with Reagraph for inte
 To use Reagraph in your components, import it like this:
 
 ```jsx
-import { GraphCanvas } from 'reagraph';
+import { GraphCanvas } from "reagraph";
 
 const MyGraph = () => {
   const nodes = [
-    { id: '1', label: 'Node 1' },
-    { id: '2', label: 'Node 2' },
-  ];
-  
-  const edges = [
-    { source: '1', target: '2', id: '1-2' }
+    { id: "1", label: "Node 1" },
+    { id: "2", label: "Node 2" },
   ];
 
-  return (
-    <GraphCanvas 
-      nodes={nodes} 
-      edges={edges} 
-    />
-  );
+  const edges = [{ source: "1", target: "2", id: "1-2" }];
+
+  return <GraphCanvas nodes={nodes} edges={edges} />;
 };
 ```
 

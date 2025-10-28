@@ -5,11 +5,13 @@
 This is a React.js project using Vite as the bundler and Reagraph for graph visualization.
 
 ## Project Structure
+
 - Built with Vite for fast development and building
 - Uses React.js for UI components
 - Integrates Reagraph for interactive graph visualization
 
 ## Development Guidelines
+
 - Use modern React patterns (hooks, functional components)
 - Follow ES6+ JavaScript standards
 - Leverage Vite's hot module replacement for development
